@@ -1,6 +1,6 @@
 # Projeler
 
-Arda Arıca'nın yaptığı web siteleri ve uygulamalar. Hizmetler ve tanıtım için: [github.com/fmzes](https://github.com/fmzes)
+Yaptığım web siteleri ve uygulamalar. Hizmetler ve tanıtım için: [github.com/fmzes](https://github.com/fmzes)
 
 ## Türk Dili ve Edebiyatı
 
